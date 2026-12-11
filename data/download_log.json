@@ -1,8 +1,9 @@
 [
   {
-    "item_name": "Bee",
-    "url": "https://drive.google.com/drive/folders/1T6euNkl_8d3fPFs2iMMHysU17f0jbXMx?usp=drive_link",
-    "status": "failed",
-    "reason": "invalid_drive_url"
+    "item_name": "Lightbulb",
+    "url": "https://drive.google.com/file/d/1fDmCnc3p-APLLsFh0m5kFaN6FKqMOYGt/view?usp=drive_link",
+    "local_path": "images/lightbulb.jpg",
+    "file_size": 39164,
+    "status": "success"
   }
 ]
